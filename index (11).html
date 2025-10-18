@@ -1,0 +1,133 @@
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XAM-PC Cours en ligne de Physique-Chimie</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-red-800">
+  <header class="bg-black-500 text-white p-4 text-center">
+    <h1 class="text-9xl font-bold">XAM-PC</h1>
+    <div class="p-10 ..."> <img class="h-100 w-50 rounded-full"src="xampc.jpg"width=200"alt="eva Make-up"></div>
+    <p class="text-lg">Cours en ligne de Physique-Chimie</p>
+  </header>
+
+<strong> INSCRIPTION </strong> <br/>
+
+  
+    <title>Formulaire d'inscription</title>
+    <link href="https:                                                                                  
+</head>
+<body>
+    <div class="container mx-auto p-4 md:p-8 lg:p-12">
+        <h1 class="text-3xl font-bold mb-4">Formulaire d'inscription</h1>
+        <form id=""form"">
+            <div class=""mb-4"">
+                <label for=""prenom"" class=""block text-lg mb-2"">Prénom :</label>
+                <input type=""text"" id=""prenom"" name=""prenom"" class=""block w-full p-2 border border-gray-400"">
+                <span id=""prenomError"" class=""text-red-500""></span>
+            </div>
+
+            <div class=""mb-4"">
+                <label for=""nom"" class=""block text-lg mb-2"">Nom :</label>
+                <input type=""text"" id=""nom"" name=""nom"" class=""block w-full p-2 border border-gray-400"">
+                <span id=""nomError"" class=""text-red-500""></span>
+            </div>
+
+            <div class=""mb-4"">
+                <label for=""numero"" class=""block text-lg mb-2"">Numéro :</label>
+                <input type=""tel"" id=""numero"" name=""numero"" class=""block w-full p-2 border border-gray-400"">
+                <span id=""numeroError"" class=""text-red-500""></span>
+            </div>
+
+            <div class=""mb-4"">
+                <label for=""email"" class=""block text-lg mb-2"">Email :</label>
+                <input type=""email"" id=""email"" name=""email"" class=""block w-full p-2 border border-gray-400"">
+                <span id=""emailError"" class=""text-red-500""></span>
+            </div>
+
+            <div class=""mb-4"">
+                <label for=""classe"" class=""block text-lg mb-2"">Classe :</label>
+                <input type=""text"" id=""classe"" name=""classe"" class=""block w-full p-2 border border-gray-400"">
+                <span id=""classeError"" class=""text-red-500""></span>
+            </div>
+
+          
+
+            <input type="submit" value="Soumettre" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('form');
+        const prenomInput = document.getElementById('prenom');
+        const nomInput = document.getElementById('nom');
+        const numeroInput = document.getElementById('numero');
+        const emailInput = document.getElementById('email');
+        const classeInput = document.getElementById('classe');
+        const fileInput = document.getElementById('file');
+
+        const prenomError = document.getElementById('prenomError');
+        const nomError = document.getElementById('nomError');
+        const numeroError = document.getElementById('numeroError');
+        const emailError = document.getElementById('emailError');
+        const classeError = document.getElementById('classeError');
+        const fileError = document.getElementById('fileError');
+
+        form.addEventListener('submit', (e) => {
+            let isValid = true;
+
+            if (prenomInput.value.trim() === '') {
+                prenomError.textContent = 'Le prénom est requis';
+                isValid = false;
+            } else {
+                prenomError.textContent = '';
+            }
+
+            if (nomInput.value.trim() === '') {
+                nomError.textContent = 'Le nom est requis';
+                isValid = false;
+            } else {
+                nomError.textContent = '';
+            }
+
+            if (numeroInput.value.trim() === '') {
+                numeroError.textContent = 'Le numéro est requis';
+                isValid = false;
+            } else if (!/^\d{9}$/.test(numeroInput.value.trim())) {
+                numeroError.textContent = 'Le numéro doit comporter 9 chiffres';
+                isValid = false;
+            } else {
+                numeroError.textContent = '';
+            }
+
+            if (emailInput.value.trim() === '') {
+                emailError.textContent = 'L\'email est requis';
+                isValid = false;
+            } else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(emailInput.value.trim())) {
+                emailError.textContent = 'L\'email est invalide';
+                isValid = false;
+            } else {
+                emailError.textContent = '';
+            }
+
+            if (classeInput.value.trim() === '') {
+                classeError.textContent = 'La classe est requise';
+                isValid = false;
+            } else {
+                classeError.textContent = '';
+            }
+
+            if (fileInput.files.length === 0) {
+                fileError.textContent = 'La capture d\'écran est requise';
+
+
+
+
+  </main>
+  <footer class="bg-bleu-900 text-white p-4 text-center mt-8">
+    <p class="text-lg shadow-md mt-8 bg-white-900 ">. Apprenez la Physique-Chimie en ligne avec XAM-PC
+</h2>&copy; Cours clairs, progressifs et accessibles 24h/24.</p>
+  </footer>
+</body>
+</html>
